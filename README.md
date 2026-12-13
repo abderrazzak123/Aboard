@@ -3,6 +3,7 @@
 A custom Android keyboard with a Liquid Glass look, Samsung-style toolbar, swipe typing, and Arabic, French and English layouts.
 
 ![Aboard screenshot](75218_53_n720.jpg)
+![Aboard French layout](75717_0_fdqd.jpg)
 
 ## Features
 
