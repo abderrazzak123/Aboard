@@ -1,27 +1,27 @@
 # Aboard
 
-Aboard is a custom Android keyboard with a Liquid Glass look, Samsung-style
-features, swipe (glide) typing, and Arabic, French and English layouts.
+A custom Android keyboard with a Liquid Glass look, Samsung-style toolbar, swipe typing, and Arabic, French and English layouts.
+
+![Aboard screenshot](75218_53_n720.jpg)
 
 ## Features
 
-- Liquid Glass theme (default) plus more built-in styles
-- Swipe typing with floating letters
-- Arabic (RTL), French (AZERTY) and English layouts
-- Translation, clipboard, emoji and voice input
-- Clean keyboard — all settings live in the app
-- Modern soft tap sound, haptic feedback and adjustable vibration
+- Liquid Glass frosted look on any theme, with rich built-in themes and animations
+- Toolbar icons spread wide like Samsung, and they disappear while typing so suggestions take the full width (like Apple)
+- Arabic, French (AZERTY) and English layouts out of the box
+- Swipe/glide typing and word suggestions
+- ⋯ overflow button for toolbar shortcuts
+- Works on 64-bit and 32-bit Android phones
 
-## Install
+## Download
 
-1. Download `Aboard-11.3.2.apk` from the Releases page.
-2. Allow "Install unknown apps" for your browser or files app.
-3. Open the APK to install Aboard.
-4. Go to Settings → General management → Keyboard list and default keyboard,
-   turn on Aboard and select it as the default keyboard.
+Get the latest APK from the [Releases page](https://github.com/abderrazzak123/Aboard/releases/latest).
+Use `Aboard-11.3.6.apk` for most phones, or the `32bit` build for older 32-bit phones.
 
-Requires Android 8.0 or later, arm64.
+## Contact
+
+Telegram: [@Abderrazza99](https://t.me/Abderrazza99)
 
 ## Credits
 
-Built from the open-source Expressive Keyboard project (MIT License).
+Based on the open-source [Expressive Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) by kotlalipopus, MIT License.
